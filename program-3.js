@@ -21,6 +21,4 @@ const bubSort = (arr) => {
 
 let result = bubSort(arr1);
 
-for (let i = 0; i < result.length; i++) {
-    console.log(result[i]);
-}
+console.log(result);

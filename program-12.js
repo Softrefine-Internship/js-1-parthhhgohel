@@ -29,6 +29,4 @@ function diffArr(arr1, arr2){
 
 let result = diffArr(arr1, arr2);
 
-for(let i=0;i<result.length; i++){
-    console.log(result[i]);
-}
+console.log(result);

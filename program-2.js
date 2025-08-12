@@ -21,6 +21,4 @@ function func(arr) {
 }
 func(arr1);
 
-for (let i = 0; i < result.length; i++) {
-    console.log(result[i]);
-}
+console.log(result);

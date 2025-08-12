@@ -13,6 +13,9 @@ function arraySum(arr1, arr2){
     let n = arr1.length;
 
     for(let i=0; i<n; i++){
+        if(arr2[i] == undefined){
+            arr2[i] = 0;
+        }
         arr2[i] = arr1[i] + arr2[i];
     }
 
@@ -20,6 +23,5 @@ function arraySum(arr1, arr2){
 }
 
 let result = arraySum(arr1, arr2);
-for(let i=0;i<result.length; i++){
-    console.log(result[i]);
-}
+
+console.log(result);

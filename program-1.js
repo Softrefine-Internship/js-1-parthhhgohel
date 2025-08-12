@@ -10,6 +10,6 @@ console.log(arr2);
 const arr3 = [];
 
 for(let i=0; i<arr1.length; i++){
-    arr3.unshift(arr1[i]);
+    arr3.push(arr1[i]);
 }
 console.log(arr3);

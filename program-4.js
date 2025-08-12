@@ -63,6 +63,4 @@ function mergeSorted(arr1, arr2) {
 
 let result = mergeSorted(arrA, arrB);
 
-for (let i = 0; i < result.length; i++) {
-    console.log(result[i]);
-}
+console.log(result);
